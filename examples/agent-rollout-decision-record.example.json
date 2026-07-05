@@ -1,0 +1,41 @@
+{
+  "team": "Payments Platform",
+  "owner": "Engineering Manager",
+  "decision": "needs_evidence",
+  "target_workflows": [
+    "bug reproduction",
+    "test repair",
+    "API migration scaffolding"
+  ],
+  "entitlements": {
+    "users": ["senior engineers", "staff engineers"],
+    "models": ["Claude Sonnet 5", "Codex"],
+    "effort_levels": ["standard", "high"],
+    "tools": ["repository read", "local test command", "pull request draft"],
+    "workspace_boundary": "sandboxed repo workspace with human approval for writes"
+  },
+  "review_evidence": [
+    "changed files",
+    "tests run",
+    "failure notes",
+    "human reviewer signoff"
+  ],
+  "metrics": [
+    {
+      "name": "weekly retained agent users",
+      "class": "retention",
+      "owner": "developer productivity lead",
+      "evidence_strength": "proxy"
+    },
+    {
+      "name": "review rework rate",
+      "class": "quality",
+      "owner": "team tech lead",
+      "evidence_strength": "direct"
+    }
+  ],
+  "measurement_blind_spots": [
+    "local exploratory work that never becomes a pull request",
+    "human-authored commits assisted by chat"
+  ]
+}

@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "Agent Rollout Systems Field Guide"
+message: "If this field guide helps your work, cite the companion Substack post and this repository."
+authors:
+  - family-names: Kumar
+    given-names: Ankit
+date-released: "2026-07-05"
+url: "https://github.com/ankitforce/agent-rollout-systems-field-guide"

@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Agent Rollout Decision Record",
+  "type": "object",
+  "required": [
+    "team",
+    "owner",
+    "decision",
+    "target_workflows",
+    "entitlements",
+    "review_evidence",
+    "metrics",
+    "measurement_blind_spots"
+  ],
+  "properties": {
+    "team": { "type": "string", "minLength": 1 },
+    "owner": { "type": "string", "minLength": 1 },
+    "decision": { "enum": ["ready", "needs_evidence", "blocked"] },
+    "target_workflows": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string" }
+    },
+    "entitlements": {
+      "type": "object",
+      "required": ["users", "models", "effort_levels", "tools", "workspace_boundary"],
+      "properties": {
+        "users": { "type": "array", "items": { "type": "string" } },
+        "models": { "type": "array", "items": { "type": "string" } },
+        "effort_levels": { "type": "array", "items": { "type": "string" } },
+        "tools": { "type": "array", "items": { "type": "string" } },
+        "workspace_boundary": { "type": "string" }
+      }
+    },
+    "review_evidence": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string" }
+    },
+    "metrics": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["name", "class", "owner", "evidence_strength"],
+        "properties": {
+          "name": { "type": "string" },
+          "class": { "type": "string" },
+          "owner": { "type": "string" },
+          "evidence_strength": { "enum": ["direct", "proxy", "watch_only"] }
+        }
+      }
+    },
+    "measurement_blind_spots": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

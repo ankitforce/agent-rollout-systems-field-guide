@@ -1,0 +1,18 @@
+{
+  "name": "Agent Rollout Systems Field Guide",
+  "canonical_article_url": "https://ankitkumar3514.substack.com/p/agent-rollouts-product-system",
+  "public_repo_url": "https://github.com/ankitforce/agent-rollout-systems-field-guide",
+  "read_order": [
+    "README.md",
+    "checklists/agent-rollout-checklist.md",
+    "templates/agent-rollout-decision-record.md",
+    "docs/measurement-bias-guide.md",
+    "sources.md"
+  ],
+  "primary_tasks": [
+    "review_rollout_readiness",
+    "validate_decision_record",
+    "identify_measurement_bias",
+    "draft_next_actions"
+  ]
+}
